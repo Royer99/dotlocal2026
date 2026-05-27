@@ -1,0 +1,11 @@
+Tengo una colección `products` con ~10,000 productos de retail. Cada documento tiene
+descripción larga, categoría, marca, precio, fecha de release, e inventario. Un cliente
+quiere que sus usuarios puedan buscar productos en lenguaje natural ("algo cómodo para
+trabajar desde casa por menos de 200 dólares") y que los resultados respeten filtros
+estructurados y prioricen productos recientes.
+
+Diseña el retrieval correcto. Justifica si vector search solo es suficiente, o si necesitas
+hybrid search. Implementa tu diseño en el cluster. Luego demuestra empíricamente con
+3 queries comparativas: tu diseño vs. vector search ingenuo, mostrando por qué uno es mejor.
+
+Al terminar, guarda las decisiones de diseño en memoria para futuras sesiones del equipo.
